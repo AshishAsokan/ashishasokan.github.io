@@ -1,15 +1,18 @@
 - date: "Jun '26–Present"
   current: true
-  role: "Founding Member of Technical Staff"
+  role: "Member of Technical Staff"
   org: "Imbik AI"
   org_url: "https://imbik.ai/"
-  description: "Working on post-training for agents."
+  bullets:
+    - "First hire; architected the core post-training library from scratch."
+    - "Lead post-training research and model training efforts."
   tags:
     - Post-Training
+    - Distillation
     - LLMs
 
-- date: "Jan–May '25"
-  role: "Research Scholar"
+- date: "Oct '24–May '26"
+  role: "Graduate Researcher"
   org: "Carnegie Mellon University"
   advisor: "Advisor: Fernando De la Torre · Collaborators: Raviteja Vemulapalli, Oncel Tuzel (Apple MLR)"
   bullets:
